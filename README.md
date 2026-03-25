@@ -6,6 +6,7 @@ Modélisation d'un coeur humain muni d'une pompe rotative d'assistance ventricul
 ## Table of Contents
 - [Installation](#installation)
 - [Usage](#usage)
+- [Analyse](#analyse)
 - [License](#license)
 - [Contact](#contact)
 
@@ -38,6 +39,8 @@ py variation_params.py
 ## Compare entre un état initial et un état légerment perturbé, possibilité de modifier la proportion des perturbations
 py Etude_equilibre.py
 
+## Analyse
+Pour l'analyse détaillée des résultats, consulter le rapport.
 ## License
 [MIT](https://choosealicense.com/licenses/mit/)
 
